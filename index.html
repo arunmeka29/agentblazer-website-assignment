@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Agentblazer Club — Anurag University</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Caveat:wght@400;600&display=swap" rel="stylesheet">
+  <script defer src="script.js"></script>
+  <!-- Optional: charts for impact visual -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+</head>
+<body class="page-root">
+
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a class="brand" href="index.html">
+        <img src="assets/agentblazer-logo.svg" alt="Agentblazer logo" class="brand-logo">
+        <span class="brand-text">Agentblazer Club</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+        <span class="sr-only">Toggle navigation</span>
+        <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+
+      <nav id="mainNav" class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a class="cta" href="https://forms.gle/Lk92B7SRBnPhFho68" target="_blank" rel="noopener">Join</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Agentblazer Club — Building the next generation of Agentforce & Responsible AI talent</h1>
+          <p class="lead">An initiative by the Office of Industry Alliances in collaboration with Salesforce Global Workforce Development. Workshops • Projects • Mentorship • Career pathways.</p>
+          <p class="hero-actions">
+            <a class="btn-primary" href="events.html#upcoming">Upcoming Events</a>
+            <a class="btn-outline" href="about.html#mission">Our Mission</a>
+          </p>
+          <dl class="quick-stats" aria-hidden="false">
+            <div><dt>Members</dt><dd id="statMembers">150+</dd></div>
+            <div><dt>Sessions</dt><dd id="statSessions">8</dd></div>
+            <div><dt>Partners</dt><dd id="statPartners">Salesforce &amp; OIA</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-media" aria-hidden="false">
+          <div class="gallery-grid" id="homeGallery">
+            <!-- images populated by script (or place static images in assets/) -->
+            <img src="assets/hero-1.jpg" alt="Students presenting project" loading="lazy">
+            <img src="assets/hero-2.jpg" alt="Club workshop scene" loading="lazy">
+            <img src="assets/hero-3.jpg" alt="Speakers on stage" loading="lazy">
+          </div>
+          <p class="gallery-note">Click to enlarge • responsive gallery</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section features" id="features">
+      <div class="container">
+        <h2>What We Do</h2>
+        <p class="section-sub">Hands-on training, project expos, mentorship and career guidance — designed for students aiming for tech careers in Agentforce & Responsible AI.</p>
+
+        <div class="grid features-grid">
+          <article class="card">
+            <div class="icon">🚀</div>
+            <h3>Launch Programs</h3>
+            <p>Structured summer training and certification-ready projects with industry mentors.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🧠</div>
+            <h3>Workshops</h3>
+            <p>Weekly labs and deep-dives into Agentforce, Responsible AI and integration patterns.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🤝</div>
+            <h3>Industry Connect</h3>
+            <p>Guest talks, placements guidance and real-world problem statements from partners.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🏆</div>
+            <h3>Project Expo</h3>
+            <p>Showcase student solutions and win recognition, internships and prizes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPEAKERS (dynamic) -->
+    <section id="speakers" class="section">
+      <div class="container">
+        <h2>Speakers & Leads</h2>
+        <p class="section-sub">Meet the minds that will guide the club — faculty and industry experts.</p>
+        <div id="speakersGrid" class="grid speakers-grid">
+          <!-- populated by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- AGENDA TIMELINE -->
+    <section id="agenda" class="section light">
+      <div class="container">
+        <h2>Inaugural Agenda</h2>
+        <div class="timeline" aria-hidden="false">
+          <!-- timeline entries injected by JS for maintainability -->
+        </div>
+      </div>
+    </section>
+
+    <!-- IMPACT (chart) -->
+    <section id="impact" class="section">
+      <div class="container chart-block">
+        <h2>Impact Projection</h2>
+        <div class="chart-wrap">
+          <canvas id="growthChart" width="600" height="360" aria-label="Projected membership growth chart" role="img"></canvas>
+        </div>
+        <p class="muted">Projection is illustrative — main goal is sustained engagement and skill development.</p>
+      </div>
+    </section>
+
+    <!-- FOOTER CTA -->
+    <section class="section cta-section">
+      <div class="container cta">
+        <h2>Ready to innovate?</h2>
+        <p>Join the Agentblazer Club to learn, build and showcase your work.</p>
+        <a class="btn-primary" href="https://forms.gle/Lk92B7SRBnPhFho68" target="_blank" rel="noopener">Become a member</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Agentblazer Club</strong><br>
+        Office of Industry Alliances, Anurag University
+      </div>
+      <div>
+        <a href="mailto:agentblazer@anurag.edu.in">agentblazer@anurag.edu.in</a><br>
+        <a href="https://www.anurag.edu.in" target="_blank" rel="noopener">anurag.edu.in</a>
+      </div>
+      <div class="socials">
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="LinkedIn">LI</a>
+        <a href="#" aria-label="Instagram">IG</a>
+      </div>
+    </div>
+    <div class="container copyright">
+      &copy; <span id="year">2025</span> Agentblazer Club — All rights reserved.
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX / GALLERY MARKUP (invisible until used) -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image viewer">✕</button>
+    <img id="lightboxImg" alt="">
+    <p id="lightboxCaption" class="lightbox-caption"></p>
+  </div>
+
+</body>
+</html>

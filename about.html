@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Agentblazer Club</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- re-use header markup from index (could be extracted to include in a templating system) -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a class="brand" href="index.html">
+        <img src="assets/agentblazer-logo.svg" alt="Agentblazer logo" class="brand-logo">
+        <span class="brand-text">Agentblazer Club</span>
+      </a>
+      <button class="nav-toggle" id="navToggleAbout" aria-expanded="false" aria-controls="mainNavAbout">
+        <span class="sr-only">Toggle navigation</span>
+        <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav id="mainNavAbout" class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="about.html">About</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a class="cta" href="https://forms.gle/Lk92B7SRBnPhFho68" target="_blank" rel="noopener">Join</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 id="mission">About the Club</h1>
+        <p class="lead">Agentblazer Club brings students together around Agentforce & Responsible AI through mentorship, projects and industry partnerships.</p>
+
+        <article class="card about-grid">
+          <div>
+            <h3>Mission</h3>
+            <p>To equip students with practical skills and ethical frameworks to build AI systems that positively impact society.</p>
+            <h3>Vision</h3>
+            <p>To be the campus hub where students learn, build and launch careers in Agentforce and Responsible AI.</p>
+          </div>
+          <figure>
+            <img src="assets/about-hero.jpg" alt="Students collaborating" loading="lazy">
+            <figcaption>Students collaborating during a project lab.</figcaption>
+          </figure>
+        </article>
+
+        <h2>Leadership & Core Team</h2>
+        <div class="grid speakers-grid" id="leadsList">
+          <!-- JS populates list for maintainability -->
+        </div>
+
+        <h2>Partners & Collaborators</h2>
+        <div class="partners">
+          <img src="assets/anurag-logo-2.png" alt="Anurag University" loading="lazy">
+          <img src="assets/salesforce-logo.svg" alt="Salesforce" loading="lazy">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container copyright">
+      &copy; <span id="yearAbout">2025</span> Agentblazer Club
+    </div>
+  </footer>
+</body>
+</html>
